@@ -1,9 +1,9 @@
 {
-  "name": "options-risk-dashboard",
+  "name": "options-strategy-analyzer",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "React, TypeScript and Tailwind dashboard for pricing a European option and stress-testing it.",
+  "description": "Build an options strategy and see its cost, break-evens, Greeks and stress test. React, TypeScript and Tailwind.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
